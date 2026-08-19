@@ -217,4 +217,4 @@ This project is intended primarily for **educational and demonstration purposes*
 
 Developed as a Java-based hotel management project to demonstrate practical software development and Object-Oriented Programming concepts.
 
-**If you find this project useful, consider giving the repository a ⭐ on GitHub.**
+
