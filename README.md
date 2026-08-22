@@ -213,7 +213,7 @@ The project can be extended with additional features such as:
 
 This project is intended primarily for **educational and demonstration purposes**. Payment processing and file storage are implemented as application-level functionality and should be replaced with secure, production-ready services before being used in a real hotel environment.
 
-## Author
+Umaima Khan
 
 Developed as a Java-based hotel management project to demonstrate practical software development and Object-Oriented Programming concepts.
 
